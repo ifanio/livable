@@ -1,17 +1,12 @@
 const propertyData = [
     { id: 1, province: '安徽', city: '淮南市', district: '潘集区', community: '潘集老城区', name: '白云新村', price: '3-15万元/套', unitPrice: '600-2200元/㎡', rentPrice: '300-500元/月', type: '住宅', lat: 32.76, lng: 116.82, climate: '亚热带季风气候', advantages: '房价低，生活成本低', disadvantages: '经济发展一般，空气质量一般', suitableFor: '预算有限的刚需购房者、养老人员、低收入家庭' },
     { id: 111, province: '海南', city: '文昌市', district: '文昌市', community: '高龙湾', name: '', price: '10-30万元/套', unitPrice: '2000-4000元/㎡', rentPrice: '400-800元/月', type: '住宅', lat: 19.63, lng: 110.81, climate: '热带季风气候', advantages: '气候温暖，海边风光，适合养老', disadvantages: '夏季较热，湿度较大', suitableFor: '养老人员、喜欢海边生活的人群、避寒度假者' },
-    { id: 112, province: '广东', city: '阳江市', district: '江城区', community: '海边度假区', name: '', price: '10-25万元/套', unitPrice: '2000-3500元/㎡', rentPrice: '500-900元/月', type: '住宅', lat: 21.85, lng: 111.97, climate: '亚热带季风气候', advantages: '海景房价格低，环境优美', disadvantages: '旅游旺季人多，淡季较冷清', suitableFor: '喜欢海边生活的人群、度假者、养老人员、投资客' },
-    { id: 113, province: '山东', city: '威海市', district: '乳山市', community: '银滩', name: '', price: '5-20万元/套', unitPrice: '1000-3000元/㎡', rentPrice: '300-600元/月', type: '住宅', lat: 36.83, lng: 121.68, climate: '温带季风气候', advantages: '海景房价格低，空气质量好', disadvantages: '冬季较冷，配套设施不足', suitableFor: '喜欢海边生活的人群、养老人员、投资客、避暑度假者' },
     { id: 114, province: '辽宁', city: '葫芦岛市', district: '兴城市', community: '兴城古城', name: '', price: '8-25万元/套', unitPrice: '1500-3500元/㎡', rentPrice: '350-700元/月', type: '住宅', lat: 40.60, lng: 120.70, climate: '温带季风气候', advantages: '历史文化丰富，海边风光', disadvantages: '冬季寒冷，经济发展一般', suitableFor: '喜欢历史文化的人群、喜欢海边生活的人群、养老人员、避暑度假者' },
     { id: 115, province: '湖北', city: '黄冈市', district: '黄梅县', community: '黄梅城区', name: '', price: '10-30万元/套', unitPrice: '2000-4000元/㎡', rentPrice: '400-800元/月', type: '住宅', lat: 30.13, lng: 116.00, climate: '亚热带季风气候', advantages: '生活成本低，交通便利', disadvantages: '经济发展一般，就业机会少', suitableFor: '预算有限的刚需购房者、养老人员、本地居民' },
     { id: 116, province: '江苏', city: '扬州市', district: '高邮市', community: '高邮城区', name: '', price: '15-40万元/套', unitPrice: '3000-5000元/㎡', rentPrice: '450-850元/月', type: '住宅', lat: 32.78, lng: 119.45, climate: '亚热带季风气候', advantages: '文化底蕴深厚，环境优美', disadvantages: '房价相对较高，夏季较热', suitableFor: '喜欢文化氛围的人群、养老人员、改善型购房者' },
     { id: 117, province: '江苏', city: '泰州市', district: '靖江市', community: '靖江城区', name: '', price: '18-45万元/套', unitPrice: '3500-5500元/㎡', rentPrice: '500-900元/月', type: '住宅', lat: 32.03, lng: 120.34, climate: '亚热带季风气候', advantages: '经济发达，交通便利', disadvantages: '房价相对较高，生活节奏较快', suitableFor: '改善型购房者、投资客、通勤者、本地居民' },
     { id: 118, province: '江苏', city: '南通市', district: '如皋市', community: '如皋城区', name: '', price: '16-42万元/套', unitPrice: '3200-5200元/㎡', rentPrice: '480-880元/月', type: '住宅', lat: 32.39, lng: 120.55, climate: '亚热带季风气候', advantages: '长寿之乡，环境优美', disadvantages: '房价相对较高，夏季较热', suitableFor: '养老人员、喜欢安静环境的人群、改善型购房者' },
     { id: 119, province: '江苏', city: '盐城市', district: '东台市', community: '东台城区', name: '', price: '14-38万元/套', unitPrice: '2800-4800元/㎡', rentPrice: '430-830元/月', type: '住宅', lat: 32.85, lng: 120.30, climate: '亚热带季风气候', advantages: '生态环境好，生活成本适中', disadvantages: '经济发展一般，交通便利性一般', suitableFor: '喜欢生态环境的人群、养老人员、预算有限的刚需购房者' },
-    { id: 120, province: '河南', city: '鹤壁市', district: '山城区', community: '山城城区', name: '', price: '2-10万元/套', unitPrice: '400-1800元/㎡', rentPrice: '250-500元/月', type: '住宅', lat: 35.90, lng: 114.28, climate: '温带季风气候', advantages: '房价极低，生活成本低', disadvantages: '经济发展缓慢，就业机会少', suitableFor: '预算有限的刚需购房者、养老人员、低收入家庭' },
-    { id: 121, province: '广西', city: '百色市', district: '右江区', community: '右江城区', name: '', price: '2-15万元/套', unitPrice: '500-2000元/㎡', rentPrice: '280-550元/月', type: '住宅', lat: 23.90, lng: 106.62, climate: '亚热带季风气候', advantages: '房价低，气候温暖', disadvantages: '经济发展一般，交通便利性一般', suitableFor: '预算有限的刚需购房者、养老人员、喜欢温暖气候的人群' },
-    { id: 122, province: '辽宁', city: '阜新市', district: '海州区', community: '海州城区', name: '', price: '2-12万元/套', unitPrice: '400-1800元/㎡', rentPrice: '260-480元/月', type: '住宅', lat: 42.01, lng: 121.66, climate: '温带季风气候', advantages: '房价极低，生活成本低', disadvantages: '冬季寒冷，经济发展缓慢', suitableFor: '预算有限的刚需购房者、养老人员、低收入家庭' },
     { id: 123, province: '河北', city: '邢台市', district: '邢台县', community: '邢台城区', name: '', price: '8-28万元/套', unitPrice: '1500-3500元/㎡', rentPrice: '300-650元/月', type: '住宅', lat: 37.06, lng: 114.48, climate: '温带季风气候', advantages: '生活成本低，交通便利', disadvantages: '空气质量一般，经济发展一般', suitableFor: '预算有限的刚需购房者、养老人员、本地居民' },
     { id: 2, province: '安徽', city: '淮南市', district: '潘集区', community: '潘集老城区', name: '白云小区', price: '3-16万元/套', unitPrice: '650-2300元/㎡', rentPrice: '300-550元/月', type: '住宅', lat: 32.76, lng: 116.82, climate: '亚热带季风气候', advantages: '房价低，生活成本低', disadvantages: '经济发展一般，空气质量一般', suitableFor: '预算有限的刚需购房者、养老人员、低收入家庭' },
     { id: 3, province: '安徽', city: '淮南市', district: '潘集区', community: '潘集老城区', name: '金桥小区', price: '4-18万元/套', unitPrice: '700-2400元/㎡', rentPrice: '350-600元/月', type: '住宅', lat: 32.76, lng: 116.82, climate: '亚热带季风气候', advantages: '房价低，生活成本低', disadvantages: '经济发展一般，空气质量一般', suitableFor: '预算有限的刚需购房者、养老人员、低收入家庭' },
@@ -269,6 +264,104 @@ function renderTable() {
         
         tbody.appendChild(row);
     });
+}
+
+function exportToExcel() {
+    // 获取表格数据
+    const table = document.querySelector('table');
+    const rows = table.querySelectorAll('tr');
+    
+    // 准备数据
+    let data = [];
+    
+    // 添加表头
+    const headers = table.querySelectorAll('th');
+    let headerRow = [];
+    headers.forEach(header => {
+        headerRow.push(header.textContent.trim());
+    });
+    data.push(headerRow);
+    
+    // 添加数据行
+    rows.forEach((row, index) => {
+        if (index === 0) return; // 跳过表头
+        
+        const cells = row.querySelectorAll('td');
+        let dataRow = [];
+        
+        cells.forEach(cell => {
+            // 处理类型标签
+            if (cell.querySelector('.type-badge')) {
+                const types = Array.from(cell.querySelectorAll('.type-badge'))
+                    .map(badge => badge.textContent.trim())
+                    .join(',');
+                dataRow.push(types);
+            } else {
+                dataRow.push(cell.textContent.trim());
+            }
+        });
+        
+        data.push(dataRow);
+    });
+    
+    // 创建工作簿
+    const wb = XLSX.utils.book_new();
+    const ws = XLSX.utils.aoa_to_sheet(data);
+    
+    // 设置列宽
+    ws['!cols'] = [
+        { wch: 8 },  // 序号
+        { wch: 10 }, // 省
+        { wch: 12 }, // 市
+        { wch: 15 }, // 区县城镇
+        { wch: 15 }, // 社区位置
+        { wch: 15 }, // 小区名称
+        { wch: 15 }, // 房价（低价参考）
+        { wch: 12 }, // 最低单价
+        { wch: 18 }, // 租房价格（低价范围浮动）
+        { wch: 10 }, // 类型
+        { wch: 12 }, // 气候
+        { wch: 15 }, // 优点
+        { wch: 15 }, // 缺点
+        { wch: 20 }  // 适宜人群
+    ];
+    
+    // 合并单元格（模拟页面上的省份合并）
+    let merges = [];
+    let currentProvince = '';
+    let startRow = 1; // 从第二行开始（表头为第一行）
+    
+    for (let i = 1; i < data.length; i++) {
+        const province = data[i][1];
+        
+        if (province !== currentProvince) {
+            if (currentProvince && i - startRow > 1) {
+                // 添加合并范围
+                merges.push({
+                    s: { r: startRow, c: 1 }, // 开始行和列
+                    e: { r: i - 1, c: 1 }  // 结束行和列
+                });
+            }
+            currentProvince = province;
+            startRow = i;
+        }
+    }
+    
+    // 处理最后一个省份的合并
+    if (currentProvince && data.length - startRow > 1) {
+        merges.push({
+            s: { r: startRow, c: 1 },
+            e: { r: data.length - 1, c: 1 }
+        });
+    }
+    
+    ws['!merges'] = merges;
+    
+    // 添加工作簿
+    XLSX.utils.book_append_sheet(wb, ws, '宜居城市数据');
+    
+    // 导出Excel文件
+    XLSX.writeFile(wb, '宜居城市数据.xlsx');
 }
 
 function mergeTableCells() {

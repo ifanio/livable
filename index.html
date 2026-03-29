@@ -17,6 +17,7 @@
         <div class="view-toggle">
             <button class="view-btn active" onclick="switchView('table')">📋 表格视图</button>
             <button class="view-btn" onclick="switchView('map')">🗺️ 地图视图</button>
+            <button class="view-btn" onclick="exportToExcel()">📊 导出Excel</button>
         </div>
 
         <div class="table-wrapper" id="table-view">
@@ -54,6 +55,7 @@
     </div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
     <script src="js/main.js"></script>
 </body>
 </html>
